@@ -7,6 +7,15 @@ public class gorev1 {
         // eden (şimdilikkod içinde sabit olaraktanımlanacak) String girilenKullanici ve String
         // girilenSifre değişkenlerini .equals() ile kontrol edin
 
+        String kullaniciAdi = "Kodrix";
+        String sifre = "123456";
+
+        String girilenKullaniciAdi = "Kodrix";
+        String girilenSifre = "12345";
+
+        System.out.println("Kullanıcı Adı Girişi: " + (kullaniciAdi.equals(girilenKullaniciAdi)));
+        System.out.println("Şifre Girişi: " + (sifre.equals(girilenSifre)));
+
     }
     
 }

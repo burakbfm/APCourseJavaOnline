@@ -27,8 +27,6 @@ public class StringKarsilastirma {
 
         // .equals sadece eşit olup olmadıklarını söyler. Peki hangisinin sözlükte önce geldiğini nasıl anlarız.
 
-
-        
         // kelime1.compareTo(kelime2) bu metot int döndürür.
         // Sıfır(0): Eğer kelime1 ve kelim2 eşitse.
         // Negatif Sayı: Eğer kelime1 alfabetik olarak kelime2'den önce geliyorsa | "armut".compareTo("elma")
