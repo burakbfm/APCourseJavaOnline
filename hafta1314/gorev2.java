@@ -11,5 +11,7 @@ public class gorev2 {
         // Ürünün adı: Laptop
         // Ürünün Fiyatı: 2500
         // Ürünün Adeti: 1
+
+        
     }
 }
