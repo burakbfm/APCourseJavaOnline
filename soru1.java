@@ -70,3 +70,20 @@ public class soru1 {
         // Task B:
     }
 }
+
+public class Main {
+    public static void main(String[] args) {
+
+        String email = "joseph.martin@school.org";
+
+        // Task A: Find the index of the first "."
+        int dotIndex = email.indexOf(".");
+
+        // Task B: Find the index of "@"
+        int atIndex = email.indexOf("@");
+
+        // Print the results
+        System.out.println(dotIndex);
+        System.out.println(atIndex);
+    }
+}
