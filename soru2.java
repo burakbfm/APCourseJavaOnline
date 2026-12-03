@@ -83,3 +83,26 @@ public class Main {
 
     }
 }
+
+public class Main {
+    public static void main(String[] args) {
+
+        String email = "joseph.martin@school.org";
+
+        int dotIndex = email.indexOf(".");
+        int atIndex = email.indexOf("@");
+
+        // Task A: Extract the first name
+        String firstName = email.substring(0, dotIndex);
+
+        // Task B: Extract the last name
+        String lastName = email.substring(dotIndex + 1, atIndex);
+
+        // Task C: Create Username 1
+        String username1 = firstName + "_" + lastName;
+
+        System.out.println(firstName);
+        System.out.println(lastName);
+        System.out.println(username1);
+    }
+}
