@@ -3,7 +3,7 @@ package hafta2526;
 public class gorev1 {
     public static void main(String[] args) {
         int yas = 20;
-        boolen davetiyeVarMi = true;
+        boolean davetiyeVarMi = true;
         // Senaryo 1 : VIP ALANA GİRİŞ İÇİN 18 YAŞINDAN BÜYÜK VE DAVETİYE GEREKLİ
 
 
