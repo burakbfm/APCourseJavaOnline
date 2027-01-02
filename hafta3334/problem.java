@@ -1,5 +1,3 @@
-package hafta3334;
-
 public class problem {
     public static void main(String[] args) {
         // Problem: Verilen bir sayının basamakları toplamını nasıl buluruz? Örn: 153 -> 1+5+3 = 9.
@@ -10,7 +8,7 @@ public class problem {
         // 4. Bu basamağı toplam'a ekle
         // 5. Saytının son basamağını / 10 ile at (sayi = sayi / 10)
 
-        int sayi = 15345874;
+        int sayi = 153;
         int orijinalSayi = sayi; // Orijinasl sayıyı kaybetmemek için kopyasını aldım.
         int toplam = 0;
 
@@ -20,6 +18,7 @@ public class problem {
             sayi /= 10; // Son basamağı atıyorum (153 -> 15)
 
         }
+
 
         System.out.println(orijinalSayi + " Sayısının basamaklar toplamı: " + toplam);
     }   
